@@ -6,6 +6,7 @@ Full Stack Software Engineer with a B.S. in Computer Science from the New Jersey
 
 ## Currently Working On
 
+- Nest - A powerful home management application
 - [Pallet](https://github.com/framwrk/pallet)
 - [Tret](https://github.com/framwrk/tret)
 - [Global AGENTS.md](https://github.com/johnnymayodev/global-agents.md)
