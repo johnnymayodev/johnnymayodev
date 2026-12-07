@@ -1,16 +1,18 @@
 # Hi, I'm Johnny
 
-Full Stack Software Engineer with a B.S. in Computer Science from the New Jersey Institute of Technology.
+I'm a Full Stack Software Engineer with a B.S. in Computer Science from the New Jersey Institute of Technology. In my free time I like to travel, go karting, and play video games. 
 
-- **Website:** [johnnymayo.com](https://johnnymayo.com)
+Feel free to contribute to any of my projects! 
+
+**Website:** [johnnymayo.com](https://johnnymayo.com)
 
 ## Currently Working On
 
 - Nest - A powerful home management application
-- [Crane](https://github.com/framwrk/crane)
-- [WorldVault](https://github.com/johnnymayodev/worldvault)
-- [Tret](https://github.com/framwrk/tret)
-- [Loadout](https://github.com/johnnymayodev/loadout)
+- [Crane](https://github.com/framwrk/crane) - SFTP Client
+- [WorldVault](https://github.com/johnnymayodev/worldvault) - Minecraft Mod
+- [Tret](https://github.com/framwrk/tret) - CLI tool to manage CLI tools
+- [Loadout](https://github.com/johnnymayodev/loadout) - A CLI tool to make multi-harness development easier
 
 ## Skills
 
