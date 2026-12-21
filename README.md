@@ -12,7 +12,7 @@ Feel free to contribute to any of my projects!
 - [Crane](https://github.com/framwrk/crane) - SFTP Client
 - [WorldVault](https://github.com/johnnymayodev/worldvault) - Minecraft Mod
 - [Tret](https://github.com/framwrk/tret) - CLI tool to manage CLI tools
-- [Loadout](https://github.com/johnnymayodev/loadout) - A CLI tool to make multi-harness development easier
+- [Atlas](https://github.com/johnnymayodev/atlas) - Self-hosted Web UI for managing Proxmox
 
 ## Skills
 
